@@ -19,7 +19,10 @@ python app.py
 
 # 실행 전 주의 사항
 [코드]
-1. **Lidar CSV 사용** (json + /info) → 중간 확인용
+1. `config.py` 파일에서 80번째 줄의 user 파라미터를 사용할 PC의 사용자 이름으로 변경 필요 <br>
+`LIDAR_FOLDER = _set_lidar_folder(user="MSI")`
+
+2. **Lidar CSV 사용** (json + /info) → 중간 확인용
     - Tank Challenge / lidarPoints 폴더 내에 `csv_debug` 폴더를 생성하여 실행
     - `server.ipynb` 또는 `app.py`에서 `save_csv` 검색
         - 중간 통합본인 csv를 확인하고 싶다면 ⇒ True
