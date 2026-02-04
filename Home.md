@@ -14,7 +14,8 @@ TBSA (Tank Battlefield Situational Awareness System) Project
 3. 아군 기지 후위 합류를 위해 RP2로 이동
 4. 베이스캠프로 합류를 위해 적에게 보이지 않도록 우회하여 이동
 
-## 시스템 아키텍처
+# 시스템 아키텍처
+> Flask 서버를 기반으로 시나리오에 맞춰 각각의 임무 수행을 SEQ로 구별하여 필요한 기능들을 배치함
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────┐
@@ -36,3 +37,5 @@ TBSA (Tank Battlefield Situational Awareness System) Project
     │ Control │       │  System   │      │ Control │       │   Fallback  │
     └─────────┘       └───────────┘      └─────────┘       └─────────────┘
 ```
+
+각 기능에 대한 세부 내용은 기능 소개 페이지에서 확인할 수 있습니다.
